@@ -3084,10 +3084,10 @@ globrex@^0.1.2:
   resolved "https://registry.yarnpkg.com/globrex/-/globrex-0.1.2.tgz#dd5d9ec826232730cd6793a5e33a9302985e6098"
   integrity sha512-uHJgbwAMwNFf5mLst7IWLNg14x1CkeqglJb/K3doi4dw6q2IvAAmM/Y81kevy83wP+Sst+nutFTYOGg3d1lsxg==
 
-globster@^1.0.1:
-  version "1.0.1"
-  resolved "https://registry.yarnpkg.com/globster/-/globster-1.0.1.tgz#6b3f1d79df25695d77e3be8bd5f518c19b495d9e"
-  integrity sha512-vQKXkjX2W/gG5tm4ONpQTQe/7kDnij4Zb7M+QD7px80jVo9xZLwep2jz3UuYvY18WrsJkzKPGafp1nvwshe/0w==
+globster@^1.0.2:
+  version "1.0.2"
+  resolved "https://registry.yarnpkg.com/globster/-/globster-1.0.2.tgz#e1b04dafbbe926fd26ac9b4c5b43d755790da5d8"
+  integrity sha512-v8H9jN8c5LfRsefPOHfLctPjjH1+HpsdF+p0GrhuCC7Nnk/Ha51m1+xto9oB172tWyVyQB/1AzucWwVXW7FTwA==
   dependencies:
     picomatch "^4.0.7"
 
@@ -3273,14 +3273,14 @@ keyv@^5.6.0:
   dependencies:
     "@keyv/serialize" "^1.1.1"
 
-knip@6.56.2:
-  version "6.56.2"
-  resolved "https://registry.yarnpkg.com/knip/-/knip-6.56.2.tgz#70708a3225b51b3110dc67e17e919229b75dc1c6"
-  integrity sha512-N20BDG8LLMj8x6KdNuEmzvXvYyJO/iEeCjNwcbt4SZ4Elx3ziWPrwqwtVpoXCssAi5sqdoM+8GD3FRZyPqLjJw==
+knip@6.57.0:
+  version "6.57.0"
+  resolved "https://registry.yarnpkg.com/knip/-/knip-6.57.0.tgz#36639a878abd19325df555eccbb92df0c8d4b9d4"
+  integrity sha512-F/cqjUy10RKqdWN241Qx4CGNmifNr+Evk7NKp9fO8dLfTOjVqjfkpzZdzMdvkObHD+wtc1kvjP/HXCT6WLzXog==
   dependencies:
     formatly "^0.12.3"
     get-tsconfig "4.14.7"
-    globster "^1.0.1"
+    globster "^1.0.2"
     jiti "^2.7.0"
     oxc-parser "^0.162.0"
     oxc-resolver "11.25.0"
